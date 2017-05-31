@@ -1,1 +1,4 @@
-Welcome to the program-wars wiki!
+# Welcome to the Program Wars wiki!
+
+## Slack Channel
+https://programwarscardgame.slack.com
