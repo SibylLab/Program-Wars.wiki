@@ -1,4 +1,3 @@
-# How to Contribute Code
 The Programming Wars project uses a software development model that centres on pull requests. To contribute code to the project:
 1. Become a contributor to the project (see "Becoming a Contributor").
 1. Clone the repository to your local machine.
