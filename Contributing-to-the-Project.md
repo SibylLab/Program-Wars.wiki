@@ -1,7 +1,7 @@
 The Programming Wars project uses a software development model that centres on pull requests. To contribute code to the project:
-1. Become a contributor to the project (see "Becoming a Contributor").
+1. Become a contributor to the project (see [Becoming a Contributor](https://github.com/johnanvik/program-wars/wiki/Becoming-a-Contributor)).
 1. Clone the repository to your local machine.
-1. Confirm that you can run the project locally (refer to the "Quick Start" and "General Build Setup" wiki pages for details).
+1. Confirm that you can run the project locally (refer to the [Quick Start](https://github.com/johnanvik/program-wars/wiki/Quick-Start-Guide) and [General Build Setup](https://github.com/johnanvik/program-wars/wiki/General-Build-Setup) for details).
 1. Create a new branch from the *master* branch to do your work on.
 1. Push your branch to Github.
 1. When you are satisfied with your work, [create a pull request on Githib](https://github.com/johnanvik/program-wars/compare). You will need to identify:
