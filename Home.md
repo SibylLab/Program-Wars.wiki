@@ -1,6 +1,6 @@
 # Program Wars
 
-Program Wars is a web-based educational card game that teaches the basic concepts of programming. 
+Program Wars is a web-based educational card game that teaches the basic concepts of computer programming and cybersecurity. 
 
 # History
 After watching his sons play Pokemon, [Dr. John Anvik](https://github.com/johnanvik) thought about developing a card game with the same combat idea, but that taught the fundamental concepts of programming (statements, loops, functions and variables) without using a programming language. The physical version of the game was created by himself and his two sons over a weekend. However, it was soon realized that to create an effective game would require a physical deck that was large and unwieldy. 
