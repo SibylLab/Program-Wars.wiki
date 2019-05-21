@@ -20,5 +20,6 @@ npm run unit
 # run all tests
 npm test
 ```
+Note: Unit tests require that firefox web browser be installed on your PC in order to run.
 
 For a detailed explanation of how things work, refer to [the *vue-loader* guide](http://vuejs-templates.github.io/webpack/) and [documentation for *vue-loader*](http://vuejs.github.io/vue-loader).
