@@ -1,8 +1,5 @@
 # Help and resources section
 
-### Program-wars: orienting yourself:
-* https://www.lucidchart.com/invitations/accept/f5aa9483-983b-492b-a3f7-897392c35426
-
 ### VueJs Tutorials:
 * https://vuejs.org/v2/guide/ 
 * https://www.youtube.com/watch?v=nyJSd6V2DRI&list=PL55RiY5tL51p-YU-Uw90qQH419BM4Iz07
