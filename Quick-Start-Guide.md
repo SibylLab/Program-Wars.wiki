@@ -8,6 +8,6 @@
    ```
 1. Host the project locally using the following command:
    ``` 
-   npm run dev
+   npm run serve
    ```
 1. Go to http://localhost:8080 in a web browser to view the development version of the project.
