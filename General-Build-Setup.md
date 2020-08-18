@@ -12,6 +12,7 @@ npm run serve
 npm run build
 
 # run unit tests (run by CI)
+# coverage report generated in program-wars/coverage
 npm run test
 
 # run linter (run locally on save, run by CI)
@@ -19,6 +20,10 @@ npm run lint
 
 # lint css (run by CI)
 npm run lint:style
+
+# generate documentation
+# code docs generated in program-wars/documentation
+npm run docs
 
 # add a dev dependency
 npm install --save-dev dependencyName
